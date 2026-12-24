@@ -1,0 +1,8 @@
+wgcf-account.toml
+wgcf-profile.conf
+*.key
+*.pem
+*.secrets
+chap-secrets
+.env
+x-ui.db
