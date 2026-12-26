@@ -11,6 +11,7 @@ Command-first notes on running an Xray (3x-ui) server, WARP, firewall, L2TP/IPse
 | [05 L2TP/IPsec](05-l2tp-ipsec-router.md) | Server and router client |
 | [06 IP blocking](06-ip-blocking.md) | Diagnosis and mitigation |
 | [07 Performance](07-performance-diagnostics.md) | BBR, iperf3, netem, tcpdump |
+| [08 WireGuard/WsTunnel](08-wireguard-wstunnel.md) | WireGuard over wstunnel |
 
 **Seen** marks something observed on my own server. Everything else is reference material: test before relying on it.
 
